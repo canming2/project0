@@ -1,0 +1,144 @@
+head {
+	text-transform:uppercase;
+}
+
+body {
+    background-color: rgb(230, 230, 230 / 1.0);
+    color: #575F7D;
+    font-family: Helvetica;
+    font-size: 17px;
+    font-weight: 100;
+    letter-spacing: 1px;
+    text-justify: center;
+
+}
+
+h1,h2,h3 {
+	font-family:'Roboto',sans-serif;
+	letter-spacing: 0.5px;
+}
+
+h1 {
+	color:#575F7D;
+	font-size:32px;
+	font-weight:300;
+}
+
+h2{
+	color:#7ECE90;
+	font-size:24px;
+	font-weight:lighter;
+}
+
+a{
+	text-decoration:none;
+	color:#6B72E1;
+	font-family:'Roboto',sans-serif;
+	font-weight：15px
+	font-size:600;
+    transition: color 0.3s ease;
+}
+
+a:hover{
+	color:yellow;
+	text-decoration:none;
+}
+
+#leader {
+  box-shadow: 0px 10px 10px rgba(0,0,0,0.9);
+}
+
+#logo { /* select the element with the id="logo" */
+  width: 100px;
+  height: 100px;
+  display: flex;
+  gap: 5px
+  align-items: center;
+}
+.img-circle { /* select all elements with the class="img-circle" */
+  border-radius: 50%;
+}
+.img-bordered {
+  border: 10px solid red;
+}
+
+
+
+
+.img-circle {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid red; /* 可以调整边框粗细 */
+}
+
+.text-justify { /* select all elements with class="justify" */
+  text-align: justify;
+}
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+
+/*customise */
+.container{
+	width:700px;
+	margin:40px auto;
+}
+.card-white{
+	background-color:white;
+	padding:40px;
+	box-shadow:0px 10px 30px rgba(0,0,0,0.1);
+	border-radius:4px;
+	margin:20px;
+	text-align: center;
+}
+
+.img-circle{
+	border-radius:50%;
+}
+.btn-blue{
+	background-color: #6B72E1;
+	color:white;
+	padding:15px 20px;
+	border-radius:50%;
+}
+.btn-blue:hover{
+	background-color: black;
+	color:white;
+}
+.list-inline{
+	list-style:none;
+	padding-left:0px;
+}
+.list-inline li {
+	display:inline;
+	padding:10px;
+}
+.list-inline i{
+	font-size:50px;
+	color:rgb(230,230,230);
+}
+.list-inline i:hover {
+	font-size:50px;
+	color:rgb(230,230,230);
+}
+/*design/
+#introduction p {
+	margin-bottom:40px;
+}
